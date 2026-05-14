@@ -1,0 +1,61 @@
+{
+  "name": "ds-codemod",
+  "version": "1.0.0",
+  "author": "Rithik Agarwal",
+  "description": "Codemod scripts for React Design System",
+  "bin": {
+    "ds-codemod": "./codemod.js",
+    "all-codemods": "./run-codemods.js"
+  },
+  "files": [
+    "src",
+    "codemod.js",
+    "run-codemods.js",
+    "README.md"
+  ],
+  "keywords": [
+    "react",
+    "react-component",
+    "@am92/react-design-system",
+    "codemod",
+    "jscodeshift"
+  ],
+  "scripts": {
+    "ds-codemod": "./codemod.js",
+    "all-codemods": "./run-codemods.js",
+    "rename": "./mui-rename.js",
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "publish:patch": "npm version patch && npm publish",
+    "publish:minor": "npm version minor && npm publish",
+    "publish:major": "npm version major && npm publish"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@babel/core": "^7.27.4",
+    "@babel/runtime": "^7.27.6",
+    "@babel/traverse": "^7.27.4",
+    "@mui/x-internals": "^8.6.0",
+    "jscodeshift": "0.16.1",
+    "jscodeshift-add-imports": "^1.0.11",
+    "postcss": "^8.5.6",
+    "postcss-cli": "^11.0.1",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/jest": "^30.0.0",
+    "@types/jscodeshift": "0.12.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.0.10",
+    "chai": "^4.5.0",
+    "dayjs": "^1.11.13",
+    "moment-timezone": "^0.6.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.8.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
