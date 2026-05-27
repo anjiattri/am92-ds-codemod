@@ -14,7 +14,7 @@ const postcssCliDirectory = path.dirname(require.resolve('postcss-cli'));
 const postcssExecutable = path.join(postcssCliDirectory, postcssCliPackage.bin.postcss);
 
 const exts = ['js', 'ts'];
-const bases = ['./src', './'];
+const bases = ['./dist', './'];
 
 async function runJscodeshiftTransform(transform, files, flags, codemodFlags) {
   const paths = bases.flatMap(base =>

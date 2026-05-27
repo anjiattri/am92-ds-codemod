@@ -1,37 +1,17 @@
 {
   "name": "@am92/ds-codemod",
   "version": "1.0.0",
-  "author": "Rithik Agarwal",
   "description": "Codemod scripts for React Design System",
   "bin": {
     "ds-codemod": "./codemod.js",
     "all-codemods": "./run-codemods.js"
   },
   "files": [
-    "src",
+    "dist",
     "codemod.js",
     "run-codemods.js",
     "README.md"
   ],
-  "keywords": [
-    "react",
-    "react-component",
-    "@am92/react-design-system",
-    "codemod",
-    "jscodeshift"
-  ],
-  "scripts": {
-    "ds-codemod": "./codemod.js",
-    "all-codemods": "./run-codemods.js",
-    "rename": "./mui-rename.js",
-    "build": "tsc",
-    "clean": "rimraf dist",
-    "prepublishOnly": "npm run clean && npm run build",
-    "publish:patch": "npm version patch && npm publish",
-    "publish:minor": "npm version minor && npm publish",
-    "publish:major": "npm version major && npm publish"
-  },
-  "license": "MIT",
   "dependencies": {
     "@babel/core": "^7.27.4",
     "@babel/runtime": "^7.27.6",
@@ -55,7 +35,39 @@
     "rimraf": "^6.0.1",
     "typescript": "^5.8.3"
   },
+  "scripts": {
+    "ds-codemod": "./codemod.js",
+    "all-codemods": "./run-codemods.js",
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "publish:patch": "npm version patch && npm publish",
+    "publish:minor": "npm version minor && npm publish",
+    "publish:major": "npm version major && npm publish"
+  },
+  "repository": "git@github.com:heliumtank92/am92-ds-codemod.git",
+  "homepage": "https://github.com/heliumtank92/am92-ds-codemod#readme",
+  "contributors": [
+    {
+      "name": "Rithik Agarwal",
+      "email": "rithik.agarwal@freechargebiz.com",
+      "url": "https://github.com/rithik56"
+    },
+    {
+      "name": "Akshat Sharma",
+      "email": "akshat.sharma@freechargebiz.com",
+      "url": "https://github.com/akshat24sharma"
+    }
+  ],
   "publishConfig": {
     "access": "public"
-  }
+  },
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "react-component",
+    "@am92/react-design-system",
+    "codemod",
+    "jscodeshift"
+  ]
 }
